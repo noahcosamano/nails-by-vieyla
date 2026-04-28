@@ -1,0 +1,459 @@
+@font-face {
+    font-family: "BrandingFont";
+    src: url(fonts/LEMONMILK-Bold.otf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --color-one: #FFDCDC;
+    --color-two: #FFF2EB;
+    --color-three: #FFE8CD;
+    --color-four: #FFD6BA;
+    --highlight: #ff77c2;
+}
+
+.gold-text {
+    background: linear-gradient(
+        to right, 
+        #bf953f, 
+        #fcf6ba, 
+        #b38728, 
+        #fbf5b7, 
+        #aa771c
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    font-weight: bold;
+    display: inline-block;
+}
+
+.gold-text-shiny {
+    background: linear-gradient(to right, #bf953f 20%, #fcf6ba 40%, #b38728 60%, #fcf6ba 80%, #bf953f 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 5s linear infinite;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+body {
+    background-color: var(--color-three);
+    margin: 0px;
+}
+
+h1 {
+    text-align: center;
+    font-family: monospace;
+    padding-bottom: 50px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+hr {
+    background-color: black;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    height: 2px;
+}
+
+.sparkleSep {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 25px;
+    width: 75px;
+}
+
+/* Nav Bar */
+.navbar {
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 15vh;
+    align-items: center;
+    background-color: var(--color-one);
+}
+
+.navbar .brandName {
+    margin-left: 5%;
+}
+
+.navbar .brandName a {
+    font-family: "BrandingFont";
+    font-weight: bold;
+    font-size: 3rem;
+    color: black;
+    text-decoration: none;
+}
+
+.navbar .links {
+    width: 35vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: auto;
+    margin-right: 5%;
+}
+
+.navbar .links a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color:black;
+}
+
+.navbar .links a:hover {
+    color: var(--highlight);
+}
+
+.links button {
+    width: 100%;
+    border: 2px solid black;
+    padding:0px;
+    border-radius: 10px;
+    background-color: var(--color-one);
+}
+
+.links button:hover {
+    border-color: var(--highlight);
+}
+
+.links button a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    font-size: large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Banner */
+.banner {
+    display:flex;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px double white;
+}
+
+.banner .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+    height: 100%;
+    width: 40%;
+    margin-right: auto;
+    background-color: var(--color-two);
+}
+
+.banner .left h1 {
+    width: 80%;
+    text-align: center;
+    margin-bottom: 0;
+
+    font-size: 5rem;
+    font-family: "BrandingFont";
+}
+
+.banner .left button {
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: var(--color-one);
+}
+
+.banner .left button:hover {
+    border-color: var(--highlight);
+}
+
+.banner .left button a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    font-size: x-large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.banner .left button a:hover {
+    color: var(--highlight);
+}
+
+.banner .right {
+    width: 60%;
+    margin-left: auto;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.banner .right img {
+    display: block;
+    width: 100%;
+    height: 33.333%;
+    object-fit: cover;
+    border-bottom: 3px solid black;
+}
+
+/* About Me */
+.about {
+    background-color:var(--color-four);
+    border-radius: 75px;
+    border: 5px solid var(--color-two);
+    padding: 30px;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+}
+
+.about h2 {
+    text-align: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+
+.about p {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    flex: 2;
+}
+
+.about img {
+    border-radius: 50%;
+    border: 5px double var(--color-two);
+    flex: 1;
+    max-width: 200px;
+}
+
+/* Footer */
+.footer {
+    padding:100px;
+    background-color: var(--color-four);
+}
+
+.footer footer {
+    text-align: center;
+    font-size: 15px;
+}
+
+/* --- contact.html --- */
+.emailForm {
+    background-color: var(--color-two);
+    padding: 40px;
+    border-radius: 15px;
+    width: 90%;    
+    max-width: 500px;
+    margin: 50px auto;
+    margin-bottom: 0px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.emailForm h2 {
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.emailForm form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.emailForm input, 
+.emailForm textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px; 
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.emailForm textarea {
+    height: 150px;
+    resize: none;
+}
+
+#charCount {
+    font-size: 12px;
+    color: #888;
+    text-align: right;
+    margin-top: -10px; 
+}
+
+.emailForm button {
+    margin-top: 10px;
+    padding: 12px 30px;
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.emailForm button:hover {
+    background-color: #ff77c2;
+}
+
+/* Social Media */
+.socials {
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    width: 100%;
+    margin: auto;
+    margin-bottom: 5%;
+}
+
+.socials div {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.socials div a {
+    width: 100%;
+    text-align: center;
+}
+
+.socials div a img {
+    display: block;
+    max-width: 25%;
+    margin: auto;
+}
+
+/* --- Mobile Styles --- */
+@media (max-width: 768px) {
+    
+    /* 1. Navbar: Stack the logo and links */
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .navbar .brandName {
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .navbar .brandName a {
+        font-size: 2rem; /* Smaller logo for mobile */
+    }
+
+    .navbar .links {
+        width: 90%;
+        margin: 0 auto;
+        gap: 15px;
+        flex-wrap: wrap; /* Allows links to wrap to a second line if needed */
+    }
+
+    .navbar .links a {
+        font-size: 1.1rem;
+    }
+
+    /* 2. Banner: Stack images under text */
+    .banner {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .banner .left {
+        width: 100%;
+        padding: 60px 0;
+        height: auto;
+    }
+
+    .banner .left h1 {
+        font-size: 3.5rem; /* Stop the title from overflowing */
+    }
+
+    .banner .right {
+        width: 100%;
+        height: 60vh; /* Give images a set height on mobile */
+    }
+
+    /* 3. About Me: The biggest fix */
+    .about {
+        flex-direction: column; /* Image on top of text */
+        margin: 20px;          /* Remove the 300px margins! */
+        border-radius: 40px;
+        text-align: center;
+    }
+
+    .about h2 {
+        text-align: center;
+    }
+
+    .about img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        margin-bottom: 15px;
+        flex-shrink: 0;
+    }
+
+    .emailForm {
+        width: 85%;
+        padding: 25px;    /* Smaller padding so there's more room for text */
+        max-width: none;  /* Remove any desktop constraints */
+        box-sizing: border-box; /* Crucial: tells the browser padding is INSIDE the 85% */
+    }
+
+    .emailForm h2 {
+        font-size: 1.5rem; /* Shrink header so it stays on one line */
+    }
+
+    /* 4. Socials: Make icons larger for tapping */
+    .socials {
+        flex-direction: column;
+    }
+
+    .socials div {
+        width: 50%;
+        text-align: center;
+    }
+
+    .socials div a img {
+        max-width: 50%; /* Larger icons for thumbs */
+    }
+
+    /* 5. Footer: Less padding */
+    .footer {
+        padding: 50px 20px;
+    }
+}
